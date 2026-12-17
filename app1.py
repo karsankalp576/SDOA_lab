@@ -12,6 +12,7 @@ def get_students():
 def main():
     print("Student Management System version 2")
     print("This is for exam")
+    print("Second commit")
 
     students = get_students()
 

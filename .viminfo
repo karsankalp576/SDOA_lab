@@ -12,7 +12,7 @@
 ~H
 # Command Line History (newest to oldest):
 :wq
-|2,0,1797484725,,"wq"
+|2,0,1797485389,,"wq"
 
 # Search String History (newest to oldest):
 
@@ -25,36 +25,50 @@
 # Registers:
 
 # File marks:
-'0  14  28  ~/app1.py
-|4,48,14,28,1797484725,"~/app1.py"
-'1  6  0  ~/docker-compose.yml
-|4,49,6,0,1797482693,"~/docker-compose.yml"
-'2  29  0  ~/build.yml
-|4,50,29,0,1797482525,"~/build.yml"
-'3  13  23  ~/Dockerfile
-|4,51,13,23,1797481740,"~/Dockerfile"
-'4  11  0  ~/app1.py
-|4,52,11,0,1797481693,"~/app1.py"
-'5  11  0  ~/app1.py
-|4,53,11,0,1797481693,"~/app1.py"
-'6  23  0  ~/app1.py
-|4,54,23,0,1797481644,"~/app1.py"
-'7  23  0  ~/app1.py
-|4,55,23,0,1797481644,"~/app1.py"
-'8  22  0  ~/app1.py
-|4,56,22,0,1797481644,"~/app1.py"
-'9  22  0  ~/app1.py
-|4,57,22,0,1797481644,"~/app1.py"
+'0  15  25  ~/app1.py
+|4,48,15,25,1797485389,"~/app1.py"
+'1  14  28  ~/app1.py
+|4,49,14,28,1797484725,"~/app1.py"
+'2  14  28  ~/app1.py
+|4,50,14,28,1797484725,"~/app1.py"
+'3  6  0  ~/docker-compose.yml
+|4,51,6,0,1797482693,"~/docker-compose.yml"
+'4  29  0  ~/build.yml
+|4,52,29,0,1797482525,"~/build.yml"
+'5  13  23  ~/Dockerfile
+|4,53,13,23,1797481740,"~/Dockerfile"
+'6  11  0  ~/app1.py
+|4,54,11,0,1797481693,"~/app1.py"
+'7  11  0  ~/app1.py
+|4,55,11,0,1797481693,"~/app1.py"
+'8  11  0  ~/app1.py
+|4,56,11,0,1797481693,"~/app1.py"
+'9  11  0  ~/app1.py
+|4,57,11,0,1797481693,"~/app1.py"
 
 # Jumplist (newest first):
+-'  15  25  ~/app1.py
+|4,39,15,25,1797485389,"~/app1.py"
+-'  14  28  ~/app1.py
+|4,39,14,28,1797485352,"~/app1.py"
 -'  14  28  ~/app1.py
 |4,39,14,28,1797484725,"~/app1.py"
+-'  11  0  ~/app1.py
+|4,39,11,0,1797484697,"~/app1.py"
 -'  11  0  ~/app1.py
 |4,39,11,0,1797484697,"~/app1.py"
 -'  6  0  ~/docker-compose.yml
 |4,39,6,0,1797482693,"~/docker-compose.yml"
 -'  6  0  ~/docker-compose.yml
 |4,39,6,0,1797482693,"~/docker-compose.yml"
+-'  6  0  ~/docker-compose.yml
+|4,39,6,0,1797482693,"~/docker-compose.yml"
+-'  6  0  ~/docker-compose.yml
+|4,39,6,0,1797482693,"~/docker-compose.yml"
+-'  1  0  ~/docker-compose.yml
+|4,39,1,0,1797482541,"~/docker-compose.yml"
+-'  1  0  ~/docker-compose.yml
+|4,39,1,0,1797482541,"~/docker-compose.yml"
 -'  1  0  ~/docker-compose.yml
 |4,39,1,0,1797482541,"~/docker-compose.yml"
 -'  1  0  ~/docker-compose.yml
@@ -67,6 +81,22 @@
 |4,39,29,0,1797482525,"~/build.yml"
 -'  29  0  ~/build.yml
 |4,39,29,0,1797482525,"~/build.yml"
+-'  29  0  ~/build.yml
+|4,39,29,0,1797482525,"~/build.yml"
+-'  29  0  ~/build.yml
+|4,39,29,0,1797482525,"~/build.yml"
+-'  29  0  ~/build.yml
+|4,39,29,0,1797482525,"~/build.yml"
+-'  29  0  ~/build.yml
+|4,39,29,0,1797482525,"~/build.yml"
+-'  1  0  ~/build.yml
+|4,39,1,0,1797482511,"~/build.yml"
+-'  1  0  ~/build.yml
+|4,39,1,0,1797482511,"~/build.yml"
+-'  1  0  ~/build.yml
+|4,39,1,0,1797482511,"~/build.yml"
+-'  1  0  ~/build.yml
+|4,39,1,0,1797482511,"~/build.yml"
 -'  1  0  ~/build.yml
 |4,39,1,0,1797482511,"~/build.yml"
 -'  1  0  ~/build.yml
@@ -91,6 +121,38 @@
 |4,39,13,23,1797481740,"~/Dockerfile"
 -'  13  23  ~/Dockerfile
 |4,39,13,23,1797481740,"~/Dockerfile"
+-'  13  23  ~/Dockerfile
+|4,39,13,23,1797481740,"~/Dockerfile"
+-'  13  23  ~/Dockerfile
+|4,39,13,23,1797481740,"~/Dockerfile"
+-'  13  23  ~/Dockerfile
+|4,39,13,23,1797481740,"~/Dockerfile"
+-'  13  23  ~/Dockerfile
+|4,39,13,23,1797481740,"~/Dockerfile"
+-'  13  23  ~/Dockerfile
+|4,39,13,23,1797481740,"~/Dockerfile"
+-'  13  23  ~/Dockerfile
+|4,39,13,23,1797481740,"~/Dockerfile"
+-'  13  23  ~/Dockerfile
+|4,39,13,23,1797481740,"~/Dockerfile"
+-'  13  23  ~/Dockerfile
+|4,39,13,23,1797481740,"~/Dockerfile"
+-'  1  0  ~/Dockerfile
+|4,39,1,0,1797481728,"~/Dockerfile"
+-'  1  0  ~/Dockerfile
+|4,39,1,0,1797481728,"~/Dockerfile"
+-'  1  0  ~/Dockerfile
+|4,39,1,0,1797481728,"~/Dockerfile"
+-'  1  0  ~/Dockerfile
+|4,39,1,0,1797481728,"~/Dockerfile"
+-'  1  0  ~/Dockerfile
+|4,39,1,0,1797481728,"~/Dockerfile"
+-'  1  0  ~/Dockerfile
+|4,39,1,0,1797481728,"~/Dockerfile"
+-'  1  0  ~/Dockerfile
+|4,39,1,0,1797481728,"~/Dockerfile"
+-'  1  0  ~/Dockerfile
+|4,39,1,0,1797481728,"~/Dockerfile"
 -'  1  0  ~/Dockerfile
 |4,39,1,0,1797481728,"~/Dockerfile"
 -'  1  0  ~/Dockerfile
@@ -123,6 +185,10 @@
 |4,39,11,0,1797481693,"~/app1.py"
 -'  11  0  ~/app1.py
 |4,39,11,0,1797481693,"~/app1.py"
+-'  24  0  ~/app1.py
+|4,39,24,0,1797481679,"~/app1.py"
+-'  23  0  ~/app1.py
+|4,39,23,0,1797481679,"~/app1.py"
 -'  23  0  ~/app1.py
 |4,39,23,0,1797481679,"~/app1.py"
 -'  22  0  ~/app1.py
@@ -181,25 +247,16 @@
 |4,39,1,0,1797481635,"~/app1.py"
 -'  1  0  ~/app1.py
 |4,39,1,0,1797481635,"~/app1.py"
--'  1  0  ~/app1.py
-|4,39,1,0,1797481635,"~/app1.py"
--'  1  0  ~/app1.py
-|4,39,1,0,1797481635,"~/app1.py"
--'  1  0  ~/app1.py
-|4,39,1,0,1797481635,"~/app1.py"
--'  1  0  ~/app1.py
-|4,39,1,0,1797481635,"~/app1.py"
--'  1  0  ~/app1.py
-|4,39,1,0,1797481635,"~/app1.py"
 
 # History of marks within files (newest to oldest):
 
 > ~/app1.py
-	*	1797484725	0
-	"	14	28
-	^	14	29
-	.	14	29
+	*	1797485387	0
+	"	15	25
+	^	15	26
+	.	15	25
 	+	14	29
+	+	15	25
 
 > ~/docker-compose.yml
 	*	1797482691	0
